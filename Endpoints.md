@@ -4,8 +4,6 @@
 http://iati-test.um.dk/api/v1/ODataService.svc
 
 ### Activities
-http://iatiquery-test.um.dk/Activities.ashx
-
 http://iati-test.um.dk/api/v1/Activities.ashx
 
 ## Version 2
