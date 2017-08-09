@@ -18,10 +18,14 @@ See the [[Endpoints|Endpoints]] page for a list of all endpoints
 
 *Activity_Budget og Activity_Transactions er også store, og kan give problemer på nogen computere og med ældre versioner af Excel.*
 
-![3_select_tables_to_download](/assets/images/3_select_tables_to_download.png)
+![3_select_tables_to_download](assets/images/3_select_tables_to_download.png)
+
+And press Ok to import data
+
+![3_1_select_tables_to_download](assets/images/3_1_select_tables_to_download.png)
 
 ### 4. Create Pivot Table In Excel
 
-![4_create_pivot_table_excel](/assets/images/4_create_pivot_table_excel.png)
+![4_create_pivot_table_excel](assets/images/4_create_pivot_table_excel.png)
 
 
